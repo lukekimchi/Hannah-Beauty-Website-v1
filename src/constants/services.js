@@ -8,6 +8,7 @@ export const servicesData = [
     description:
       "Why settle for one treatment when you could refresh your whole look in a single visit? Pair your brow treatment with a lip blush, eyeliner, or lash lift and unlock exclusive combo pricing you won't find anywhere else, saving you real money and making the most of your time in the chair. Walk out with your brows, lips, and eyes refreshed together in perfect harmony, instead of stretching your glow-up across multiple separate bookings.\n\nCombo pricing applies only when both treatments are completed on the same day, so make the most of your appointment, treat yourself to the full package, and leave feeling like the best version of you.",
     prices: {
+      effectiveFrom: "1 January 2027",
       headers: ["Combo", "Extra Info", "Price"],
       rows: [
         {
@@ -42,6 +43,7 @@ export const servicesData = [
     description:
       "NANO HAIRSTROKE + SHADING\n\nNano hairstroke and shading is a semi-permanent cosmetic technique done with a handheld tool, that combines precise nano hairstrokes with a soft shading effect to create natural-looking and defined eyebrows. It's a more advanced technique compared to older methods like microblading. Pigments are designed to naturally fade over time allowing for adjustments to colour and shape as the client's natural features change.\nAt Hannah Beauty, we pride ourselves on providing the best, most natural brows, with no worry about scarring or discolouration.",
     prices: {
+      effectiveFrom: "1 January 2027",
       headers: ["Session", "Extra Info", "Price"],
       rows: [
         {
@@ -82,6 +84,7 @@ export const servicesData = [
     description:
       "Lash lift is a cosmetic procedure that enhances and curls natural eyelashes, providing a semi-permanent lift and a more open-eyed appearance without the need for eyelash extensions.",
     prices: {
+      effectiveFrom: "1 January 2027",
       headers: ["Session", "", "Price"],
       rows: [
         {
@@ -105,6 +108,7 @@ export const servicesData = [
     description:
       "Eyeliner semi-permanent tattoo is a cosmetic procedure in which pigments are implanted along the lash line to create the appearance of defined and long-lasting eyeliner, offering a hassle-free solution for enhanced eyes. No need to put on eyeliner every single morning.",
     prices: {
+      effectiveFrom: "1 January 2027",
       headers: ["Session", "Extra Info", "Price"],
       rows: [
         {
@@ -140,6 +144,7 @@ export const servicesData = [
     description:
       "Lip blush semi-permanent tattoo involves depositing pigments onto the lips to enhance their natural color, define the lip contour, and create a subtle, semi-permanent tint.",
     prices: {
+      effectiveFrom: "1 January 2027",
       headers: ["Session", "Extra Info", "Price"],
       rows: [
         {
@@ -181,6 +186,7 @@ export const servicesData = [
     description:
       "Scalp micro-pigmentation (SMP) is a non-invasive cosmetic procedure that uses tiny ink deposits to replicate the appearance of hair follicles, providing the illusion of a fuller scalp.\n\nCost and the number of sessions required depends on the area requiring SMP.",
     prices: {
+      effectiveFrom: "1 January 2027",
       headers: ["Area", "No. of Sessions", "Price"],
       rows: [
         {

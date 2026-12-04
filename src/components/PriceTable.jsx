@@ -14,6 +14,16 @@ const PriceTable = ({ priceData, isSMP }) => {
     <div className="my-20">
       <Table>
         <TableCaption className="my-10 text-gray-600 text-base lg:text-sm">
+          {priceData.effectiveFrom && (
+            <div className="mb-2">
+              <em>
+                Prices effective from {priceData.effectiveFrom}. Our current
+                prices will remain in effect until 31 December 2026. Clients
+                who have already booked for 2027 will also receive the
+                current pricing.
+              </em>
+            </div>
+          )}
           <em>
             *Prices are subject to change depending on your specific situation.
           </em>

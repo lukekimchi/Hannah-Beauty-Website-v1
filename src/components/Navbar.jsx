@@ -1,11 +1,12 @@
 import { NavLink } from "react-router-dom";
 import Notice from "./Notice";
-import { academy } from "../constants/notice";
+import { academy, priceIncrease } from "../constants/notice";
 
 const Navbar = () => {
   return (
     <div className="stick-to-top">
-      <Notice title={academy.title} text={academy.text} />
+      {/* <Notice title={academy.title} text={academy.text} /> */}
+      <Notice title={priceIncrease.title} text={priceIncrease.text} />
       <div className="flex w-screen h-24 lg:h-16 justify-center bg-primary border-b border-gray-500">
         <nav className="flex w-[70%] justify-between items-center text-black uppercase">
           <NavLink to="/">

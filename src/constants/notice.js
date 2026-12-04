@@ -1,6 +1,6 @@
 const priceIncrease = {
-  title: "Prices increasing soon.",
-  text: "Bookings fill up quickly so book your appointment now! We'd love to have you.",
+  title: "Prices listed are effective from 1 January 2027.",
+  text: "Our current prices will remain in effect until 31 December 2026. Clients who have already booked for 2027 will also receive the current pricing.",
 };
 
 const academy = {
