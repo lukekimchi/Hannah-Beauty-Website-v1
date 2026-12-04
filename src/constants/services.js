@@ -13,12 +13,12 @@ export const servicesData = [
         {
           session: "1st",
           extraInfo: "",
-          price: "$500",
+          price: "$580",
         },
         {
           session: "2nd",
-          extraInfo: "4-6 weeks after 1st session",
-          price: "$200",
+          extraInfo: "4-8 weeks after 1st session",
+          price: "$230",
         },
         {
           session: "refresh",
@@ -28,8 +28,14 @@ export const servicesData = [
         {
           session: "refresh",
           extraInfo:
-            "13-24 months (returning clients only)",
+            "12-24 months (returning clients only)",
           price: "$400 - 500",
+        },
+        {
+          session: "refresh",
+          extraInfo:
+            "24+ months (returning clients only)",
+          price: "$580 (1st session price applies)",
         },
       ],
     },
@@ -47,12 +53,12 @@ export const servicesData = [
         {
           session: "Lash Lift",
           extraInfo: "",
-          price: "$80",
+          price: "$90",
         },
         {
           session: "Lash Lift + Tint",
           extraInfo: "For extra vividity and darkness in your lashes.",
-          price: "$90",
+          price: "$110",
         },
       ],
     },
@@ -70,23 +76,23 @@ export const servicesData = [
         {
           session: "1st",
           extraInfo: "option of wings or no wings",
-          price: "$400 (wings)\n$250 (no wings)",
+          price: "$450 (wings)\n$300 (no wings)",
         },
         {
           session: "2nd",
-          extraInfo: "4-6 weeks after 1st session",
-          price: "$150",
+          extraInfo: "4-8 weeks after 1st session",
+          price: "$200",
         },
         {
           session: "refresh",
-          extraInfo: "3-12 months (returning clients only)",
-          price: "$250 - 350",
+          extraInfo: "with wings 3-24 months (returning clients only)",
+          price: "$250 - 400",
         },
         {
           session: "refresh",
           extraInfo:
-            "13-24 months (returning clients only)",
-          price: "$400",
+            "no wings 3-24 months (returning clients only)",
+          price: "$250 - 300",
         },
       ],
     },
@@ -125,7 +131,7 @@ export const servicesData = [
         {
           session: "refresh",
           extraInfo:
-            "13-24 months (returning clients only)",
+            "12+ months (returning clients only)",
           price: "$400 - 450",
 
         },
