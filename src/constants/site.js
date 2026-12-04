@@ -105,6 +105,7 @@ export const routes = [
   "/eyeliner",
   "/lip_blush",
   "/smp",
+  "/combos",
   "/academy",
   "/academy/brows",
   "/academy/lash_lift",

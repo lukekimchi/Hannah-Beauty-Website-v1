@@ -16,6 +16,9 @@ const ServicesPage = ({ service }) => {
           <Tabs defaultValue={service.name}>
             <div className="flex justify-center">
               <TabsList className="w-[90%] justify-between px-12 rounded-none py-5 mt-10">
+                <TabsTrigger className="tab-trigger" value="combos">
+                <Link to="/combos">COMBOS</Link>
+                </TabsTrigger>
                 <TabsTrigger className="tab-trigger" value="brows">
                   <Link to="/brows">BROWS</Link>
                 </TabsTrigger>

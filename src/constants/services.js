@@ -1,5 +1,39 @@
 export const servicesData = [
   {
+    id: 6,
+    name: "combos",
+    img: "./images/combos/combos.webp",
+    preview:
+      "Bundle your treatments in one visit and save on combo pricing.",
+    description:
+      "Why settle for one treatment when you could refresh your whole look in a single visit? Pair your brow treatment with a lip blush, eyeliner, or lash lift and unlock exclusive combo pricing you won't find anywhere else, saving you real money and making the most of your time in the chair. Walk out with your brows, lips, and eyes refreshed together in perfect harmony, instead of stretching your glow-up across multiple separate bookings.\n\nCombo pricing applies only when both treatments are completed on the same day, so make the most of your appointment, treat yourself to the full package, and leave feeling like the best version of you.",
+    prices: {
+      headers: ["Combo", "Extra Info", "Price"],
+      rows: [
+        {
+          session: "Brows + Lip Blush",
+          extraInfo: "same-day treatments",
+          price: "$980",
+        },
+        {
+          session: "Brows + Eyeliner",
+          extraInfo: "with wings, same-day treatments",
+          price: "$980",
+        },
+        {
+          session: "Brows + Eyeliner",
+          extraInfo: "no wings, same-day treatments",
+          price: "$830",
+        },
+        {
+          session: "Brows + Lash Lift",
+          extraInfo: "same-day treatments",
+          price: "$630",
+        },
+      ],
+    },
+  },
+  {
     id: 1,
     name: "brows",
     img: "./images/brows/brows.webp",

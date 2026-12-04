@@ -26,27 +26,31 @@ const App = () => {
         <Route path="book" element={<HomePage />} />
         <Route
           path="services"
-          element={<ServicesPage service={servicesData[0]} />}
-        />
-        <Route
-          path="brows"
-          element={<ServicesPage service={servicesData[0]} />}
-        />
-        <Route
-          path="lash_lift"
           element={<ServicesPage service={servicesData[1]} />}
         />
         <Route
-          path="eyeliner"
+          path="brows"
+          element={<ServicesPage service={servicesData[1]} />}
+        />
+        <Route
+          path="lash_lift"
           element={<ServicesPage service={servicesData[2]} />}
         />
         <Route
-          path="lip_blush"
+          path="eyeliner"
           element={<ServicesPage service={servicesData[3]} />}
         />
         <Route
-          path="smp"
+          path="lip_blush"
           element={<ServicesPage service={servicesData[4]} />}
+        />
+        <Route
+          path="smp"
+          element={<ServicesPage service={servicesData[5]} />}
+        />
+        <Route
+          path="combos"
+          element={<ServicesPage service={servicesData[0]} />}
         />
         <Route path="academy">
           <Route path="" element={<AcademyHomePage/>} />

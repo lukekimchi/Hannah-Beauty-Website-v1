@@ -5,6 +5,8 @@ import ServiceGallery from "./ServiceGallery";
 import ServiceFaq from "./ServiceFaq";
 
 const ServiceDetails = ({ service }) => {
+  const isCombos = service.name === "combos";
+
   return (
     <div>
       <ServiceDetailCard
@@ -17,8 +19,8 @@ const ServiceDetails = ({ service }) => {
         priceData={service.prices}
         isSMP={service.name === "smp"}
       />
-      <ServiceGallery service={service.name} />
-      <ServiceFaq service={service.name} />
+      {!isCombos && <ServiceGallery service={service.name} />}
+      {!isCombos && <ServiceFaq service={service.name} />}
     </div>
   );
 };
