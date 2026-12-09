@@ -59,7 +59,7 @@ export const servicesData = [
         {
           session: "refresh",
           extraInfo: "3-12 months (returning clients only)",
-          price: "$250 - 350",
+          price: "$250 - 400",
         },
         {
           session: "refresh",
@@ -70,7 +70,7 @@ export const servicesData = [
         {
           session: "refresh",
           extraInfo:
-            "24+ months (returning clients only)",
+            "24+ months",
           price: "$580 (1st session price applies)",
         },
       ],
